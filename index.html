@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cocoa sweet shop | Artisanal Chocolate</title>
+    <meta name="description" content="Experience the finest artisanal chocolates and sweets at Cocoa Noir.">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" data-route="home">Cocoa sweet shop</a>
+            <ul class="nav-links">
+                <li><a href="#" data-route="home" class="active">Home</a></li>
+                <li><a href="#" data-route="shop">Shop</a></li>
+                <li><a href="#" data-route="about">About Us</a></li>
+                <li><a href="#" data-route="contact">Contact Us</a></li>
+            </ul>
+            <div class="cart-icon">
+                <i data-lucide="shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Home View -->
+        <section id="view-home" class="view active">
+            <!-- Hero -->
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>The Art of Fine Chocolate</h1>
+                    <p>Handcrafted confections made with passion and the finest ingredients from around the world.</p>
+                    <button class="btn btn-primary" data-route="shop">Explore Collection</button>
+                </div>
+            </div>
+            <!-- Featured -->
+            <div class="featured section-padding">
+                <h2 class="section-title">Signature Sweets</h2>
+                <div class="product-grid" id="featured-products">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop View -->
+        <section id="view-shop" class="view">
+            <div class="page-header section-padding">
+                <h1>Our Collection</h1>
+                <p>Discover our range of artisanal chocolates, macarons, and truffles.</p>
+            </div>
+            <div class="shop-container section-padding">
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="truffles">Truffles</button>
+                    <button class="filter-btn" data-filter="macarons">Macarons</button>
+                    <button class="filter-btn" data-filter="bars">Chocolate Bars</button>
+                </div>
+                <div class="product-grid" id="all-products">
+                    <!-- Injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Details View -->
+        <section id="view-details" class="view">
+            <div class="details-container section-padding" id="product-details-content">
+                <!-- Injected by JS -->
+            </div>
+        </section>
+
+        <!-- About View -->
+        <section id="view-about" class="view">
+            <div class="about-hero">
+                <h1>Our Story</h1>
+            </div>
+            <div class="about-content section-padding">
+                <div class="about-text">
+                    <h2>A Passion for Perfection</h2>
+                    <p>Founded in 2015, Cocoa sweet shop began with a simple vision: to elevate the art of chocolate.
+                        Our
+                        journey started in a small kitchen in Paris, where our founder, Chef Amelie Noir, experimented
+                        with single-origin cacao and unique flavor combinations.</p>
+                    <p>Today, we continue to handcraft every confection with the same dedication to quality, using only
+                        ethically sourced ingredients to create moments of pure delight.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder about-img"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact View -->
+        <section id="view-contact" class="view">
+            <div class="page-header section-padding">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you. Reach out with any inquiries or custom orders.</p>
+            </div>
+            <div class="contact-container section-padding">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i data-lucide="map-pin"></i>
+                        <p>123 Patisserie Avenue<br>Paris, France 75001</p>
+                    </div>
+                    <div class="info-item">
+                        <i data-lucide="phone"></i>
+                        <p>+33 1 23 45 67 89</p>
+                    </div>
+                    <div class="info-item">
+                        <i data-lucide="mail"></i>
+                        <p>hello@cocoanoir.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i data-lucide="clock"></i>
+                        <p>Mon-Sat: 10AM - 8PM<br>Sun: Closed</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Cocoa sweet shop</h3>
+                <p>Artisanal chocolate and fine sweets.</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#"><i data-lucide="instagram"></i></a>
+                <a href="#"><i data-lucide="facebook"></i></a>
+                <a href="#"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cocoa sweet shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
